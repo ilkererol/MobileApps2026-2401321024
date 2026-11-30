@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/petsFragment"
+        android:icon="@drawable/ic_pets"
+        android:title="@string/nav_pets" />
+    <item
+        android:id="@+id/remindersFragment"
+        android:icon="@drawable/ic_notifications"
+        android:title="@string/nav_reminders" />
+    <item
+        android:id="@+id/statsFragment"
+        android:icon="@drawable/ic_stats"
+        android:title="@string/nav_stats" />
+</menu>
