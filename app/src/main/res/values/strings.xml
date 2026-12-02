@@ -21,4 +21,24 @@
     <string name="error_birth_date_future">Датата не може да е в бъдещето</string>
     <string name="delete_pet_title">Изтриване на любимец</string>
     <string name="delete_pet_message">Ще бъдат изтрити и всички ваксини, посещения и напомняния за този любимец.</string>
+    <string name="reminder_type_feeding">Хранене</string>
+    <string name="reminder_type_vaccination">Ваксинация</string>
+    <string name="reminder_type_medication">Лекарство</string>
+    <string name="reminder_type_visit">Преглед</string>
+    <string name="filter_all">Всички</string>
+    <string name="reminders_empty">Още нямаш напомняния</string>
+    <string name="add_reminder">Добави напомняне</string>
+    <string name="reminder_form_title">Напомняне</string>
+    <string name="reminder_pet_label">Любимец</string>
+    <string name="reminder_type_label">Тип</string>
+    <string name="reminder_title_label">Заглавие</string>
+    <string name="reminder_when_label">Дата и час</string>
+    <string name="reminder_date_label">Избери дата</string>
+    <string name="reminder_time_label">Избери час</string>
+    <string name="reminder_subtitle">%1$s • %2$s • %3$s</string>
+    <string name="error_pet_required">Избери любимец</string>
+    <string name="error_title_required">Въведи заглавие</string>
+    <string name="error_time_required">Избери дата и час</string>
+    <string name="delete_reminder_title">Изтриване на напомняне</string>
+    <string name="delete_reminder_message">Напомнянето ще бъде изтрито.</string>
 </resources>

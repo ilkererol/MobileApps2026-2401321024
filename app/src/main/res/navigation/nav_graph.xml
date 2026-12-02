@@ -25,4 +25,13 @@
             android:defaultValue="0L"
             app:argType="long" />
     </fragment>
+    <fragment
+        android:id="@+id/reminderFormFragment"
+        android:name="com.example.mypetapp.ui.reminders.ReminderFormFragment"
+        android:label="@string/reminder_form_title">
+        <argument
+            android:name="reminderId"
+            android:defaultValue="0L"
+            app:argType="long" />
+    </fragment>
 </navigation>
