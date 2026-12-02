@@ -3,4 +3,5 @@
     <string name="nav_pets">Любимци</string>
     <string name="nav_reminders">Напомняния</string>
     <string name="nav_stats">Статистика</string>
+    <string name="pets_empty">Още нямаш любимци</string>
 </resources>

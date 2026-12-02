@@ -10,7 +10,8 @@
         android:label="@string/app_name"
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
-        android:theme="@style/Theme.MyPetApp">
+        android:theme="@style/Theme.MyPetApp"
+        android:name=".MyPetApplication">
         <activity
             android:name=".MainActivity"
             android:exported="true"
