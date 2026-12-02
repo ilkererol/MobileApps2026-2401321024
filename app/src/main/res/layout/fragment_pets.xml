@@ -20,4 +20,13 @@
         android:text="@string/pets_empty"
         android:textAppearance="?attr/textAppearanceBodyLarge"
         android:visibility="gone" />
+
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/add_pet_fab"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|end"
+        android:layout_margin="16dp"
+        android:contentDescription="@string/add_pet"
+        app:srcCompat="@drawable/ic_add" />
 </FrameLayout>

@@ -16,4 +16,13 @@
         android:id="@+id/statsFragment"
         android:name="com.example.mypetapp.ui.stats.StatsFragment"
         android:label="@string/nav_stats" />
+    <fragment
+        android:id="@+id/petFormFragment"
+        android:name="com.example.mypetapp.ui.pets.PetFormFragment"
+        android:label="@string/pet_form_title">
+        <argument
+            android:name="petId"
+            android:defaultValue="0L"
+            app:argType="long" />
+    </fragment>
 </navigation>

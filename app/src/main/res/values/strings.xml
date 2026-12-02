@@ -4,4 +4,21 @@
     <string name="nav_reminders">Напомняния</string>
     <string name="nav_stats">Статистика</string>
     <string name="pets_empty">Още нямаш любимци</string>
+    <string name="pet_form_title">Любимец</string>
+    <string name="add_pet">Добави любимец</string>
+    <string name="pet_name_label">Име</string>
+    <string name="pet_species_label">Вид</string>
+    <string name="pet_breed_label">Порода</string>
+    <string name="pet_birth_date_label">Дата на раждане</string>
+    <string name="pet_gender_label">Пол</string>
+    <string name="pet_chip_label">Чип номер</string>
+    <string name="pet_notes_label">Бележки</string>
+    <string name="pet_choose_photo">Избери снимка</string>
+    <string name="action_save">Запази</string>
+    <string name="action_delete">Изтрий</string>
+    <string name="action_cancel">Отказ</string>
+    <string name="error_name_required">Въведи име</string>
+    <string name="error_birth_date_future">Датата не може да е в бъдещето</string>
+    <string name="delete_pet_title">Изтриване на любимец</string>
+    <string name="delete_pet_message">Ще бъдат изтрити и всички ваксини, посещения и напомняния за този любимец.</string>
 </resources>

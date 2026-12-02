@@ -1,23 +1,36 @@
 package com.example.mypetapp.ui.pets
 
+import android.net.Uri
 import android.view.LayoutInflater
 import android.view.ViewGroup
 import androidx.recyclerview.widget.DiffUtil
 import androidx.recyclerview.widget.ListAdapter
 import androidx.recyclerview.widget.RecyclerView
+import com.example.mypetapp.R
 import com.example.mypetapp.data.entity.Pet
 import com.example.mypetapp.databinding.ItemPetBinding
 
-class PetAdapter : ListAdapter<Pet, PetAdapter.PetViewHolder>(PetDiffCallback) {
+class PetAdapter(
+    private val onPetClick: (Pet) -> Unit,
+) : ListAdapter<Pet, PetAdapter.PetViewHolder>(PetDiffCallback) {
     class PetViewHolder(
         private val binding: ItemPetBinding,
     ) : RecyclerView.ViewHolder(binding.root) {
-        fun bind(pet: Pet) {
+        fun bind(
+            pet: Pet,
+            onPetClick: (Pet) -> Unit,
+        ) {
             binding.petName.text = pet.name
             binding.petSubtitle.text =
                 listOf(pet.species, pet.breed)
                     .filter { it.isNotBlank() }
                     .joinToString(" • ")
+            if (pet.photoUri == null) {
+                binding.petPhoto.setImageResource(R.drawable.ic_pets)
+            } else {
+                binding.petPhoto.setImageURI(Uri.parse(pet.photoUri))
+            }
+            binding.root.setOnClickListener { onPetClick(pet) }
         }
     }
 
@@ -33,7 +46,7 @@ class PetAdapter : ListAdapter<Pet, PetAdapter.PetViewHolder>(PetDiffCallback) {
         holder: PetViewHolder,
         position: Int,
     ) {
-        holder.bind(getItem(position))
+        holder.bind(getItem(position), onPetClick)
     }
 }
 

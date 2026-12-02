@@ -16,13 +16,4 @@ class PetRepository(
     suspend fun updatePet(pet: Pet) = petDao.update(pet)
 
     suspend fun deletePet(pet: Pet) = petDao.delete(pet)
-
-    // Временно: тестови данни за Етап 2. Изтрива се в Етап 3.
-    suspend fun seedSamplePets() {
-        if (petDao.count() == 0) {
-            petDao.insert(Pet(name = "Рекс", species = "Куче", breed = "Немска овчарка"))
-            petDao.insert(Pet(name = "Мису", species = "Котка", breed = "Персийска"))
-            petDao.insert(Pet(name = "Кеша", species = "Папагал"))
-        }
-    }
 }

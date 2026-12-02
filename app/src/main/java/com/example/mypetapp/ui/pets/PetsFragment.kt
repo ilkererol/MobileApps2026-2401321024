@@ -4,10 +4,13 @@ import android.os.Bundle
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
+import androidx.core.os.bundleOf
 import androidx.core.view.isVisible
 import androidx.fragment.app.Fragment
 import androidx.lifecycle.ViewModelProvider
+import androidx.navigation.fragment.findNavController
 import com.example.mypetapp.MyPetApplication
+import com.example.mypetapp.R
 import com.example.mypetapp.databinding.FragmentPetsBinding
 
 class PetsFragment : Fragment() {
@@ -32,8 +35,14 @@ class PetsFragment : Fragment() {
         val viewModel =
             ViewModelProvider(this, PetsViewModelFactory(app.petRepository))[PetsViewModel::class.java]
 
-        val adapter = PetAdapter()
+        val adapter = PetAdapter { pet ->
+            val args = Bundle().apply { putLong(PetFormFragment.ARG_PET_ID, pet.id) }
+            findNavController().navigate(R.id.petFormFragment, args)
+        }
         binding.petsRecycler.adapter = adapter
+        binding.addPetFab.setOnClickListener {
+            findNavController().navigate(R.id.petFormFragment)
+        }
 
         viewModel.pets.observe(viewLifecycleOwner) { pets ->
             adapter.submitList(pets)
