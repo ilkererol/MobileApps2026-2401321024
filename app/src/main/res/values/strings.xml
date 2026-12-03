@@ -41,4 +41,9 @@
     <string name="error_time_required">Избери дата и час</string>
     <string name="delete_reminder_title">Изтриване на напомняне</string>
     <string name="delete_reminder_message">Напомнянето ще бъде изтрито.</string>
+    <string name="qr_passport">QR паспорт</string>
+    <string name="qr_share">Сподели</string>
+    <string name="qr_hint">Сканирай кода с камерата на телефона</string>
+    <string name="qr_content_description">QR код на дигиталния паспорт</string>
+    <string name="qr_share_chooser">Сподели QR паспорта</string>
 </resources>

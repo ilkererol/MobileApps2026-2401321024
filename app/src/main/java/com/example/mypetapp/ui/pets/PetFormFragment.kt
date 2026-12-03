@@ -15,6 +15,7 @@ import com.example.mypetapp.MyPetApplication
 import com.example.mypetapp.R
 import com.example.mypetapp.data.entity.Pet
 import com.example.mypetapp.databinding.FragmentPetFormBinding
+import com.example.mypetapp.ui.qr.QrPassportFragment
 import com.example.mypetapp.util.DateFormatter
 import com.example.mypetapp.util.PetFormError
 import com.google.android.material.datepicker.MaterialDatePicker
@@ -65,6 +66,8 @@ class PetFormFragment : Fragment() {
         binding.saveButton.setOnClickListener { save() }
         binding.deleteButton.isVisible = petId != PetFormViewModel.NEW_PET_ID
         binding.deleteButton.setOnClickListener { confirmDelete() }
+        binding.qrButton.isVisible = petId != PetFormViewModel.NEW_PET_ID
+        binding.qrButton.setOnClickListener { openQrPassport(petId) }
     }
 
     private fun observeViewModel() {
@@ -172,6 +175,11 @@ class PetFormFragment : Fragment() {
             .setNegativeButton(R.string.action_cancel, null)
             .setPositiveButton(R.string.action_delete) { _, _ -> viewModel.delete() }
             .show()
+    }
+
+    private fun openQrPassport(petId: Long) {
+        val args = Bundle().apply { putLong(QrPassportFragment.ARG_PET_ID, petId) }
+        findNavController().navigate(R.id.qrPassportFragment, args)
     }
 
     private fun photoDir() = File(requireContext().filesDir, "pet_photos")

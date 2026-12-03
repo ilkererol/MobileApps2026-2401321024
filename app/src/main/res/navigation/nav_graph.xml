@@ -34,4 +34,13 @@
             android:defaultValue="0L"
             app:argType="long" />
     </fragment>
+    <fragment
+        android:id="@+id/qrPassportFragment"
+        android:name="com.example.mypetapp.ui.qr.QrPassportFragment"
+        android:label="@string/qr_passport">
+        <argument
+            android:name="petId"
+            android:defaultValue="0L"
+            app:argType="long" />
+    </fragment>
 </navigation>
